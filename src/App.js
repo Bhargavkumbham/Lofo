@@ -15,9 +15,9 @@ function App() {
   ];
 
   const howItWorksSteps = [
-    "Attach Lofo to your item.",
-    "Track your item via the mobile app.",
-    "Get alerts when your item moves out of range.",
+    "Attach Lofo to your item",
+    "Track your item via the mobile app",
+    "Get alerts when your item moves out of range",
   ];
 
   const pricingPlans = [
