@@ -1,23 +1,40 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Header from './components/Header';
+import Features from './components/Features';
+import HowItWorks from './components/HowItWorks';
+import Pricing from './components/Pricing';
+import Footer from './components/Footer';
 
 function App() {
+  const brandName = "Lofo";
+
+  const features = [
+    "Real-time GPS tracking",
+    "Wide coverage network",
+    "Easy mobile app control",
+  ];
+
+  const howItWorksSteps = [
+    "Attach Lofo to your item",
+    "Track your item via the mobile app",
+    "Get alerts when your item moves out of range",
+  ];
+
+  const pricingPlans = [
+    { name: "Basic", price: "$5/month" },
+    { name: "Premium", price: "$10/month" },
+    { name: "Family", price: "$20/month" },
+  ];
+
+  const contactEmail = "contact@lofo.com";
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Header brandName={brandName} />
+      <Features features={features} />
+      <HowItWorks steps={howItWorksSteps} />
+      <Pricing plans={pricingPlans} />
+      <Footer contactEmail={contactEmail} />
     </div>
   );
 }
