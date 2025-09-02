@@ -21,9 +21,9 @@ function App() {
   ];
 
   const pricingPlans = [
-    { name: "Basic", price: "$5/month" },
-    { name: "Premium", price: "$10/month" },
-    { name: "Family", price: "$20/month" },
+    { name: "Basic", price: "$10/month" },
+    { name: "Premium", price: "$20/month" },
+    { name: "Family", price: "$50/month" },
   ];
 
   const contactEmail = "contact@lofo.com";
